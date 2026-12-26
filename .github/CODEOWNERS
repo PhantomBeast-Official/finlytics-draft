@@ -1,0 +1,47 @@
+# ============================================================
+# CODEOWNERS — Repository Ownership & Review Policy
+# Repository Owner: @PhantomBeast-Official
+# Purpose: Enforce owner review across all repository changes.
+# ============================================================
+
+# ------------------------------------------------------------
+# GLOBAL OWNERSHIP
+# Every file and directory requires owner review.
+# ------------------------------------------------------------
+
+* @PhantomBeast-Official
+
+# ------------------------------------------------------------
+# GITHUB CONFIGURATION & SECURITY
+# ------------------------------------------------------------
+
+.github/ @PhantomBeast-Official
+.github/workflows/ @PhantomBeast-Official
+.github/ISSUE_TEMPLATE/ @PhantomBeast-Official
+
+# ------------------------------------------------------------
+# REPOSITORY DOCUMENTATION
+# ------------------------------------------------------------
+
+README.md @PhantomBeast-Official
+LICENSE @PhantomBeast-Official
+CONTRIBUTING.md @PhantomBeast-Official
+SECURITY.md @PhantomBeast-Official
+CODE_OF_CONDUCT.md @PhantomBeast-Official
+
+# ------------------------------------------------------------
+# DEPENDENCIES & PACKAGE CONFIGURATION
+# ------------------------------------------------------------
+
+package.json @PhantomBeast-Official
+package-lock.json @PhantomBeast-Official
+requirements.txt @PhantomBeast-Official
+
+# ------------------------------------------------------------
+# AUTOMATION & CONFIGURATION
+# ------------------------------------------------------------
+
+*.yml @PhantomBeast-Official
+*.yaml @PhantomBeast-Official
+*.json @PhantomBeast-Official
+*.config.* @PhantomBeast-Official
