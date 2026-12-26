@@ -1,0 +1,35 @@
+# ============================================================
+# Finlytics — .gitattributes
+# Purpose: same line endings and file handling on every machine.
+# ============================================================
+
+# Store text files with LF in the repository and check them out with LF.
+* text=auto eol=lf
+
+# Shell scripts must keep LF so bash can run them.
+*.sh text eol=lf
+
+# Windows scripts must keep CRLF so cmd.exe can run them.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# The pnpm lockfile is generated.
+# Hide it from diffs and mark it generated on GitHub.
+pnpm-lock.yaml text eol=lf -diff linguist-generated=true
+
+# Documents and media are binary.
+# Git must not change their bytes or merge them as text.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.docx binary
+*.xlsx binary
+*.zip binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary

@@ -28,14 +28,15 @@ LICENSE @PhantomBeast-Official
 CONTRIBUTING.md @PhantomBeast-Official
 SECURITY.md @PhantomBeast-Official
 CODE_OF_CONDUCT.md @PhantomBeast-Official
+AGENTS.md @PhantomBeast-Official
 
 # ------------------------------------------------------------
 # DEPENDENCIES & PACKAGE CONFIGURATION
 # ------------------------------------------------------------
 
 package.json @PhantomBeast-Official
-package-lock.json @PhantomBeast-Official
-requirements.txt @PhantomBeast-Official
+pnpm-lock.yaml @PhantomBeast-Official
+pnpm-workspace.yaml @PhantomBeast-Official
 
 # ------------------------------------------------------------
 # AUTOMATION & CONFIGURATION
