@@ -1,0 +1,32 @@
+# ============================================================
+# Finlytics — EditorConfig
+# Purpose: one formatting baseline for every editor.
+# Editors that support EditorConfig apply these rules automatically.
+# ============================================================
+
+# Mark this file as the project root so editor search stops here.
+root = true
+
+# Default rules for every text file in the repository.
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# Markdown uses two trailing spaces for a hard line break, so keep them.
+[*.md]
+trim_trailing_whitespace = false
+
+# Makefile recipes must use a real tab character.
+[Makefile]
+indent_style = tab
+
+# Windows batch scripts must keep CRLF line endings.
+[*.bat]
+end_of_line = crlf
+
+[*.cmd]
+end_of_line = crlf
